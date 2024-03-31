@@ -1,0 +1,1 @@
+<p>This area is for my blogs, I will document my programming journey in this sidebar.</p>
